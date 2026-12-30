@@ -9,6 +9,12 @@ readtime: 7 min read
 
 Significant DraftView updates, grouped by month.
 
+## December 2026
+
+- **Switch between organizations**: If you belong to more than one organization, choose which one to work in from the account menu. The top bar shows the active organization's name. See [Work in more than one organization](../collaboration/work-in-more-than-one-organization).
+- **One Reviews list for all your organizations**: Team reviews from every organization now appear in a single list, each labeled with its organization. Filter by organization, and your role in each one applies to its rows.
+- **Leave an organization**: Members of more than one organization can leave one from **Members**. You can't leave your only organization, or an organization where you are the only Admin.
+
 ## November 2026
 
 - **Render and edit Mermaid diagrams**: Mermaid diagram blocks (` ```mermaid `) render as graphical diagrams in both the review surface and the visual editor. You can edit diagram code directly in DraftView and see changes update live. Diagrams automatically match your active theme (System, Light, or Dark). See [Supported file formats](../reference/supported-file-formats#mermaid-diagrams).
