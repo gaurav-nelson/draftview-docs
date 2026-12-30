@@ -77,5 +77,6 @@ DraftView reopens the tab you used last. If the GitHub App isn't connected yet, 
 
 - [Roles and permissions](roles-and-permissions)
 - [Sign-off and oversight](sign-off-and-oversight)
+- [Work in more than one organization](work-in-more-than-one-organization)
 - [Configure doc reviews](configure-doc-reviews)
 - [Push teammate feedback to GitHub](../send-to-github/push-reviewer-feedback)
